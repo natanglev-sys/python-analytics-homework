@@ -14,3 +14,7 @@ This project includes basic data analysis tasks completed as part of my Data Ana
 
 ## Status:
 Learning in progress
+## Result:
+- completed data analysis tasks
+- improved understanding of data processing
+- gained practical experience working with data
